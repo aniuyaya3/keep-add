@@ -1,1 +1,7 @@
-http://212.26.252.240:8080#家宽_Russia_Ryazan'
+http://90.241.14.100:80#家宽_United_Kingdom_Bedworth
+http://103.138.26.33:8080#家宽_Bangladesh_Dhaka
+socks5://171.96.87.98:1080#家宽_Thailand_Samut_Prakan
+socks5://27.64.90.62:1080#家宽_Vietnam_Ho_Chi_Minh_City
+http://101.96.120.3:3128#家宽_Vietnam_Hanoi
+http://189.51.171.229:999#家宽_Mexico_Merida
+https://222.104.53.178:443#家宽_South_Korea_Seoul

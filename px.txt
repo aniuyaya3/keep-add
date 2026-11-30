@@ -1,7 +1,1 @@
-https://176.99.187.28:443#家宽_Russia_Moscow
-https://91.80.166.24:443#家宽_Italy_Ivrea
-socks5://37.192.3.175:1080#家宽_Russia_Novosibirsk
-socks5://81.195.233.91:1080#家宽_Russia_Moscow
-socks5://180.246.179.97:1080#家宽_Indonesia_Banda_Aceh
-socks5://180.246.235.41:1080#家宽_Indonesia_Makassar
-http://175.207.232.81:8080#家宽_South_Korea_Seongnam-si
+http://212.26.252.240:8080#家宽_Russia_Ryazan'

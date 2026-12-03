@@ -1,8 +1,7 @@
-https://65.115.204.118:443#家宽_United_States_Carrollton
-http://201.218.175.249:999#家宽_Mexico_Sierra_Mojada
-http://125.24.42.7:8080#家宽_Thailand_Bangkok
-http://118.69.37.240:3128#家宽_Vietnam_Vung_Tau
-https://153.246.71.141:443#家宽_Japan_Ichigaya-honmuracho
-http://14.232.239.9:3128#家宽_Vietnam_Hanoi
-https://218.38.2.146:443#家宽_South_Korea_Seoul
-socks5://219.79.192.18:5001#家宽_Hong_Kong_Hong_Kong
+http://79.112.75.30:8118#家宽_Spain_Meco
+http://113.171.155.251:3128#家宽_Vietnam_Hanoi
+socks5://165.90.35.254:1080#家宽_South_Africa_Alexandra
+http://45.194.7.19:999#家宽_Colombia_Mocoa
+http://189.237.71.116:999#家宽_Mexico_Tlalpan
+socks5://165.90.77.31:1080#家宽_Mozambique_Maputo
+socks5://165.90.39.98:1080#家宽_South_Africa_Alexandra

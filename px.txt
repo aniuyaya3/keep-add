@@ -1,8 +1,4 @@
-http://118.172.23.40:8080#家宽_Thailand_Chiang_Mai
-http://61.7.131.17:8080#家宽_Thailand_Surin
-http://78.101.160.167:8080#家宽_Qatar_Doha
-http://103.89.61.30:80#家宽_India_Lucknow
-http://1.32.48.75:8081#家宽_Malaysia_Nyalas
-socks5://180.183.255.206:1080#家宽_Thailand_Bangkok
-http://103.253.127.142:8080#家宽_Indonesia_Jombang
-http://14.232.226.37:8080#家宽_Vietnam_Hanoi
+socks5://66.65.3.142:1080#家宽_United_States_Manhattan
+http://113.161.74.142:3128#家宽_Vietnam_Ho_Chi_Minh_City
+https://43.136.120.141:7777#家宽_Hong_Kong_Central
+http://180.180.151.239:8080#家宽_Thailand_Chachoengsao

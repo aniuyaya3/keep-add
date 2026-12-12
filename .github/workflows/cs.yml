@@ -51,8 +51,8 @@ jobs:
         run: |
           python proxy_check.py \
             --workers "${{ inputs.workers || '16' }}" \
-            --race "${{ inputs.race || '4' }}" \
-            --max-inflight "${{ inputs.max_inflight || '32' }}" \
+            --race "${{ inputs.race || '8' }}" \
+            --max-inflight "${{ inputs.max_inflight || '64' }}" \
             --output px.txt
 
       - name: Upload px.txt artifact

@@ -1,4 +1,7 @@
-socks5://195.29.76.244:1080#家宽_Croatia_Lopatinec
-socks5://103.150.108.34:1080#家宽_Indonesia_Jakarta
+socks5://45.128.70.43:1080#家宽_Hungary_Turkeve
 socks5://91.211.120.124:1080#家宽_Ukraine_Kyiv
+socks5://65.20.147.159:1080#家宽_Iraq_Baghdad
 socks5://103.205.113.236:1080#家宽_India_Haridwar
+http://187.221.127.54:999#家宽_Mexico_Tlalpan
+socks5://137.97.244.94:1080#家宽_India_Mumbai
+https://79.188.239.43:8443#家宽_Poland_Torun

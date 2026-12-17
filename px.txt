@@ -1,10 +1,5 @@
-socks5://176.36.86.19:1080#家宽_Ukraine_Kyiv
-socks5://143.137.201.87:1080#家宽_Brazil_Abel_Figueiredo
-http://103.160.69.53:7777#家宽_Indonesia_Tulungagung
-http://110.138.103.69:80#家宽_Indonesia_Pekalongan
-http://103.56.235.210:8020#家宽_Indonesia_Jakarta
-http://202.125.68.13:3030#家宽_Bangladesh_Dhaka
-socks5://187.221.140.233:1080#家宽_Mexico_Tlalpan
-socks5://41.74.113.176:1080#家宽_Tanzania_Dar_es_Salaam
-socks5://41.78.168.237:1080#家宽_Tanzania_Dar_es_Salaam
-http://102.204.88.180:8090#家宽_Kenya_Nairobi
+http://1.2.240.171:8080#家宽_Thailand_Phop_Phra
+socks5://202.131.238.218:1080#家宽_Mongolia_Ulan_Bator
+http://38.210.54.180:999#家宽_Peru_Lima
+http://38.210.54.181:999#家宽_Peru_Lima
+http://175.184.236.50:1111#家宽_Indonesia_Jakarta

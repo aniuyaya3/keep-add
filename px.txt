@@ -1,8 +1,7 @@
-socks5://181.209.165.154:1080#家宽_Guatemala_San_Antonio_La_Paz
-https://47.149.9.211:443#家宽_United_States_Pomona
-socks5://94.26.87.60:1080#家宽_Bulgaria_Sofia
-socks5://185.183.93.94:1080#家宽_Ukraine_Lutsk
-socks5://94.26.221.69:1080#家宽_Yemen_Sanaa
-http://118.179.152.122:81#家宽_Bangladesh_Ramna_Maidan
-socks5://94.26.218.1:1080#家宽_Yemen_Sanaa
-socks5://103.148.44.169:1080#家宽_Indonesia_Muara_Bungo
+http://90.247.251.22:80#家宽_United_Kingdom_Coventry
+socks5://84.91.3.134:1080#家宽_Portugal_Palmela
+socks5://87.197.126.15:1080#家宽_Slovakia_Bratislava
+http://125.228.127.199:80#家宽_Taiwan_Taipei
+socks5://188.161.42.109:1080#家宽_Palestinian_Territory_Nablus
+socks5://41.60.250.211:1080#家宽_Kenya_Nairobi
+http://96.30.79.84:8081#家宽_Thailand_Bangkok

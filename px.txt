@@ -1,7 +1,11 @@
+https://206.223.183.13:9443#家宽_Canada_Toronto
+https://206.223.183.21:443#家宽_Canada_Toronto
+https://47.149.9.211:443#家宽_United_States_Pomona
 http://90.247.251.22:80#家宽_United_Kingdom_Coventry
 socks5://84.91.3.134:1080#家宽_Portugal_Palmela
-socks5://87.197.126.15:1080#家宽_Slovakia_Bratislava
-http://125.228.127.199:80#家宽_Taiwan_Taipei
-socks5://188.161.42.109:1080#家宽_Palestinian_Territory_Nablus
+socks5://181.209.165.154:1080#家宽_Guatemala_San_Antonio_La_Paz
+socks5://87.197.126.15:1080#家宽_Slovakia_Presov
 socks5://41.60.250.211:1080#家宽_Kenya_Nairobi
-http://96.30.79.84:8081#家宽_Thailand_Bangkok
+http://125.228.127.199:80#家宽_Taiwan_Taipei
+socks5://93.94.178.147:1080#家宽_Russia_Irkutsk
+http://96.30.79.84:8081#家宽_Thailand_Bang_Lamung

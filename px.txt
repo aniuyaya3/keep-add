@@ -1,0 +1,9 @@
+http://47.59.23.192:8080#家宽_Spain_El_Viso
+http://186.78.108.82:999#家宽_Chile_Villa_Alemana
+https://181.118.147.80:443#家宽_Colombia_Bogota
+socks5://83.228.95.55:1080#家宽_Bulgaria_Ihtiman
+socks5://42.113.94.203:5001#家宽_Vietnam_Phu_Tu_Son
+socks5://171.96.186.103:1080#家宽_Thailand_Bangkok
+https://195.141.53.153:443#家宽_Switzerland_Thalwil
+socks5://178.253.99.241:1080#家宽_Syria_Damascus
+http://221.167.189.46:8080#家宽_South_Korea_Ulsan

@@ -1,11 +1,6 @@
-socks5://179.159.130.175:1080#家宽_Brazil_Campinas
-socks5://185.233.244.223:1080#家宽_Turkey_Istanbul
-https://180.150.76.229:443#家宽_Australia_Sydney
-http://156.38.94.194:8090#家宽_Togo_Lome
-socks5://86.120.193.91:1080#家宽_Romania_Bucharest
-socks5://154.126.165.194:1080#家宽_Cameroon_Douala
-socks5://58.186.177.13:1080#家宽_Vietnam_Hanoi
-socks5://46.46.44.175:1080#家宽_Russia_Artem
-http://14.252.111.150:8080#家宽_Vietnam_Hanoi
-http://190.109.22.229:999#家宽_Colombia_Bogota
-http://148.244.84.40:3128#家宽_Mexico_Mexico_City
+http://45.174.93.68:3128#家宽_Mexico_La_Tinaja
+socks5://189.231.70.151:1080#家宽_Mexico_Chihuahua
+socks5://113.53.91.21:1080#家宽_Thailand_Chon_Buri
+socks5://121.169.46.116:1090#家宽_South_Korea_Suwon
+http://49.156.44.115:8080#家宽_Cambodia_Phnom_Penh
+socks5://93.99.68.158:1080#家宽_Czechia_Stary_Poddvorov

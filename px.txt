@@ -1,8 +1,5 @@
-socks5://72.216.191.81:1080#家宽_United_States_Phoenix
-socks5://193.85.159.91:1080#家宽_Czechia_Prague
-socks5://176.215.176.117:1080#家宽_Russia_Moscow
-http://177.91.122.62:80#家宽_Brazil_Regente_Feijo
-socks5://94.178.172.123:1080#家宽_Ukraine_Cherkasy
-socks5://177.84.210.47:1080#家宽_Brazil_Votuporanga
-http://118.174.163.54:5000#家宽_Thailand_Bangkok
-http://94.74.177.82:8080#家宽_Iran_Shiraz
+socks5://109.183.153.149:1080#家宽_Czechia_Chrast
+socks5://5.183.200.70:1080#家宽_Ukraine_Kyiv
+https://181.126.49.38:443#家宽_Paraguay_Asuncion
+socks5://46.207.89.174:1080#家宽_Austria_Sankt_Margarethen_im_Lungau
+http://103.169.134.114:8080#家宽_Indonesia_Kediri

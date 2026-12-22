@@ -27,7 +27,6 @@ jobs:
           seleniumbase install chromedriver
 
       - name: 🌐 设置sing-box代理转发
-        continue-on-error: true
         env:
           NODE_LINK: ${{ secrets.NODE_LINK }} # 在secret里设置 NODE_LINK 代理启用代理 
         run: |

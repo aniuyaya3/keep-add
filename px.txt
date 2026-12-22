@@ -1,6 +1,8 @@
-http://45.174.93.68:3128#家宽_Mexico_La_Tinaja
-socks5://189.231.70.151:1080#家宽_Mexico_Chihuahua
-socks5://113.53.91.21:1080#家宽_Thailand_Chon_Buri
-socks5://121.169.46.116:1090#家宽_South_Korea_Suwon
-http://49.156.44.115:8080#家宽_Cambodia_Phnom_Penh
-socks5://93.99.68.158:1080#家宽_Czechia_Stary_Poddvorov
+socks5://72.216.191.81:1080#家宽_United_States_Phoenix
+socks5://193.85.159.91:1080#家宽_Czechia_Prague
+socks5://176.215.176.117:1080#家宽_Russia_Moscow
+http://177.91.122.62:80#家宽_Brazil_Regente_Feijo
+socks5://94.178.172.123:1080#家宽_Ukraine_Cherkasy
+socks5://177.84.210.47:1080#家宽_Brazil_Votuporanga
+http://118.174.163.54:5000#家宽_Thailand_Bangkok
+http://94.74.177.82:8080#家宽_Iran_Shiraz

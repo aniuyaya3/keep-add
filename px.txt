@@ -1,9 +1,2 @@
-http://186.121.144.138:999#家宽_Colombia_San_Gil
-http://84.0.150.15:8080#家宽_Hungary_Foldes
-https://31.32.19.111:8081#家宽_France_Paris
-socks5://185.186.69.98:1080#家宽_Italy_Malonno
-socks5://178.183.215.187:1080#家宽_Poland_Szczawno-Zdroj
-http://157.66.129.29:7777#家宽_Indonesia_Lumajang
-http://171.101.40.165:8080#家宽_Thailand_Pattaya
-socks5://178.183.72.25:1080#家宽_Poland_Zoliborz
-socks5://178.183.222.183:1080#家宽_Poland_Warsaw
+socks5://89.106.143.114:1080#家宽_Ireland_Waterford
+socks5://41.175.196.253:1080#家宽_Tanzania_Dar_es_Salaam

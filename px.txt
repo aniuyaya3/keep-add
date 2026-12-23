@@ -1,5 +1,9 @@
-socks5://109.183.153.149:1080#家宽_Czechia_Chrast
-socks5://5.183.200.70:1080#家宽_Ukraine_Kyiv
-https://181.126.49.38:443#家宽_Paraguay_Asuncion
-socks5://46.207.89.174:1080#家宽_Austria_Sankt_Margarethen_im_Lungau
-http://103.169.134.114:8080#家宽_Indonesia_Kediri
+http://186.121.144.138:999#家宽_Colombia_San_Gil
+http://84.0.150.15:8080#家宽_Hungary_Foldes
+https://31.32.19.111:8081#家宽_France_Paris
+socks5://185.186.69.98:1080#家宽_Italy_Malonno
+socks5://178.183.215.187:1080#家宽_Poland_Szczawno-Zdroj
+http://157.66.129.29:7777#家宽_Indonesia_Lumajang
+http://171.101.40.165:8080#家宽_Thailand_Pattaya
+socks5://178.183.72.25:1080#家宽_Poland_Zoliborz
+socks5://178.183.222.183:1080#家宽_Poland_Warsaw

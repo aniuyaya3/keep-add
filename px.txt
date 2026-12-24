@@ -1,9 +1,8 @@
-https://189.250.69.24:443#家宽_Mexico_Oaxaca
-https://72.28.165.185:8090#家宽_United_States_Aiken
-http://201.4.68.94:8080#家宽_Syria_Tallbisah
-socks5://179.105.90.92:1080#家宽_Brazil_Vitoria
-https://176.99.186.98:443#家宽_Russia_Moscow
-http://41.139.179.149:8090#家宽_Kenya_Nairobi
-socks5://176.39.25.78:1080#家宽_Ukraine_Orzhiv
-https://43.136.120.141:7777#家宽_Hong_Kong_Jordan
-http://117.6.106.163:3128#家宽_Vietnam_Hanoi
+http://187.155.92.70:999#家宽_Mexico_Merida
+socks5://81.60.220.168:1080#家宽_Spain_Quintana
+https://95.0.151.178:4343#家宽_Turkey_Istanbul
+socks5://96.9.88.28:1080#家宽_Cambodia_Phnom_Penh
+http://187.155.189.186:8080#家宽_Mexico_Merida
+socks5://27.64.29.55:1080#家宽_Vietnam_Ho_Chi_Minh_City
+http://1.54.247.252:8080#家宽_Vietnam_Hanoi
+http://125.26.204.160:3128#家宽_Thailand_Ban_Mae_Thalop

@@ -1,2 +1,9 @@
-socks5://89.106.143.114:1080#家宽_Ireland_Waterford
-socks5://41.175.196.253:1080#家宽_Tanzania_Dar_es_Salaam
+https://189.250.69.24:443#家宽_Mexico_Oaxaca
+https://72.28.165.185:8090#家宽_United_States_Aiken
+http://201.4.68.94:8080#家宽_Syria_Tallbisah
+socks5://179.105.90.92:1080#家宽_Brazil_Vitoria
+https://176.99.186.98:443#家宽_Russia_Moscow
+http://41.139.179.149:8090#家宽_Kenya_Nairobi
+socks5://176.39.25.78:1080#家宽_Ukraine_Orzhiv
+https://43.136.120.141:7777#家宽_Hong_Kong_Jordan
+http://117.6.106.163:3128#家宽_Vietnam_Hanoi

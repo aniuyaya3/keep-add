@@ -1,10 +1,3 @@
-https://188.87.194.209:443#家宽_Spain_Barcelona
-http://78.101.222.196:8080#家宽_Qatar_Doha
-http://103.152.21.76:3128#家宽_Indonesia_Jakarta
-socks5://45.55.137.21:1080#家宽_Tunisia_Gafsa
-http://103.152.199.123:8080#家宽_India_Nagpur
-http://103.118.152.52:8080#家宽_Bangladesh_Dhaka
-https://41.191.232.21:443#家宽_Zimbabwe_Harare
-http://103.118.153.33:8080#家宽_Bangladesh_Dhaka
-https://43.136.120.141:7777#家宽_Hong_Kong_Jordan
-http://182.95.139.60:8080#家宽_India_Durg
+socks5://84.0.165.205:1080#家宽_Hungary_Budaors
+socks5://41.220.236.162:1080#家宽_Kenya_Nairobi
+http://103.51.205.114:8082#家宽_Indonesia_Jaten

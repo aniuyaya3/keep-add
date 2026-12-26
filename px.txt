@@ -1,8 +1,9 @@
-http://201.218.175.241:999#家宽_Mexico_San_Buenaventura
-http://81.78.197.190:80#家宽_United_Kingdom_West_End
-socks5://46.11.139.251:1080#家宽_Malta_Birkirkara
-socks5://200.6.134.14:1080#家宽_Brazil_Sao_Joao_da_Barra
-socks5://80.80.171.181:1080#家宽_Albania_Tirana
-socks5://27.96.93.199:1080#家宽_Pakistan_Karachi
-https://103.157.169.202:443#家宽_India_Jaipur
-socks5://103.160.164.241:1080#家宽_Indonesia_Singaraja
+https://82.198.149.170:443#家宽_Ireland_Naas
+http://181.118.80.32:8080#家宽_Argentina_Mendoza
+socks5://93.111.232.217:1080#家宽_Austria_Vienna
+socks5://93.112.130.16:1080#家宽_Saudi_Arabia_Jeddah
+https://62.90.77.30:443#家宽_Israel_Tel_Aviv
+http://117.2.123.187:3128#家宽_Vietnam_Van_Canh
+socks5://171.253.94.71:1093#家宽_Vietnam_Thanh_Hoa
+socks5://103.192.159.178:1080#家宽_Bangladesh_Kafrul
+socks5://148.224.97.84:1080#家宽_Mexico_Morelia

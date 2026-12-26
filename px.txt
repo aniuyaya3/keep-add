@@ -1,3 +1,8 @@
-socks5://84.0.165.205:1080#家宽_Hungary_Budaors
-socks5://41.220.236.162:1080#家宽_Kenya_Nairobi
-http://103.51.205.114:8082#家宽_Indonesia_Jaten
+http://201.218.175.241:999#家宽_Mexico_San_Buenaventura
+http://81.78.197.190:80#家宽_United_Kingdom_West_End
+socks5://46.11.139.251:1080#家宽_Malta_Birkirkara
+socks5://200.6.134.14:1080#家宽_Brazil_Sao_Joao_da_Barra
+socks5://80.80.171.181:1080#家宽_Albania_Tirana
+socks5://27.96.93.199:1080#家宽_Pakistan_Karachi
+https://103.157.169.202:443#家宽_India_Jaipur
+socks5://103.160.164.241:1080#家宽_Indonesia_Singaraja

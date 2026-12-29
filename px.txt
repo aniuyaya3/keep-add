@@ -1,7 +1,5 @@
-http://93.105.90.194:3128#家宽_Poland_Warsaw
-http://45.229.157.102:3128#家宽_Brazil_Ipatinga
-socks5://190.141.135.180:1080#家宽_Panama_Panama
-https://109.250.179.94:443#家宽_Germany_Nuernberg
-http://38.188.63.167:7777#家宽_Indonesia_Semarang
-http://45.229.157.97:3128#家宽_Brazil_Ipatinga
-http://129.205.200.212:3128#家宽_Botswana_Gaborone
+socks5://187.140.163.176:1080#家宽_Mexico_Celaya
+https://74.103.66.15:443#家宽_United_States_Bel_Air
+http://123.253.137.173:8082#家宽_Philippines_Manila
+socks5://14.177.41.220:1080#家宽_Vietnam_Hanoi
+https://80.24.34.107:8090#家宽_Spain_Palma

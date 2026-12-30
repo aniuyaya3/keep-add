@@ -1,6 +1,4 @@
-socks5://188.84.151.44:1080#家宽_Spain_Sevilla
-https://217.92.132.233:443#家宽_Germany_Berlin
-socks5://170.246.111.90:1080#家宽_Brazil_Gramado
-socks5://85.26.128.96:1080#家宽_Russia_Moscow
-http://118.71.86.119:9000#家宽_Vietnam_Haiphong
-socks5://103.157.117.227:1080#家宽_Indonesia_Bekasi
+socks5://82.214.90.90:1080#家宽_Serbia_Belgrade
+http://62.90.105.249:8080#家宽_Israel_Herzliya
+socks5://41.220.134.211:1080#家宽_Tanzania_Arusha
+socks5://41.220.136.185:1080#家宽_Tanzania_Arusha

@@ -1,6 +1,3 @@
-http://45.175.39.14:999#家宽_Venezuela_Caracas
-socks5://186.210.22.124:1080#家宽_Brazil_Uberlandia
-socks5://31.42.49.40:1080#家宽_Ukraine_Kyiv
-http://122.187.52.182:8080#家宽_India_New_Delhi
-socks5://2.190.10.249:1080#家宽_Iran_Tehran
-http://221.148.221.169:8080#家宽_South_Korea_Seongnam-si
+socks5://177.129.179.141:1080#家宽_Brazil_Paraty
+http://160.19.146.89:2022#家宽_Indonesia_Bangunrejo
+socks5://103.191.169.206:1080#家宽_Indonesia_Watampone

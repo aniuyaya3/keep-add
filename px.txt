@@ -1,4 +1,6 @@
-socks5://82.214.90.90:1080#家宽_Serbia_Belgrade
-http://62.90.105.249:8080#家宽_Israel_Herzliya
-socks5://41.220.134.211:1080#家宽_Tanzania_Arusha
-socks5://41.220.136.185:1080#家宽_Tanzania_Arusha
+http://45.175.39.14:999#家宽_Venezuela_Caracas
+socks5://186.210.22.124:1080#家宽_Brazil_Uberlandia
+socks5://31.42.49.40:1080#家宽_Ukraine_Kyiv
+http://122.187.52.182:8080#家宽_India_New_Delhi
+socks5://2.190.10.249:1080#家宽_Iran_Tehran
+http://221.148.221.169:8080#家宽_South_Korea_Seongnam-si

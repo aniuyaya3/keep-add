@@ -2,7 +2,7 @@ name: cs Proxy Scan
 
 on:
   schedule:
-    # 每 3 小时一次（UTC），错开整点降低 GitHub 定时拥挤
+    # 每日两班（UTC 09:17 / 23:17），错开整点降低 GitHub 定时拥挤
     - cron: "17 9,23 * * *"
   workflow_dispatch:
     inputs:
@@ -19,7 +19,7 @@ on:
         required: false
         default: "64"
 
-# 回写 px.txt 需要写权限
+# 回写 px.txt / px_all.txt 需要写权限
 permissions:
   contents: write
 
@@ -55,28 +55,58 @@ jobs:
             --max-inflight "${{ inputs.max_inflight || '64' }}" \
             --output px.txt
 
-      - name: Upload px.txt artifact
+      # 把本轮 px.txt 累计合并进 px_all.txt（按代理地址去重，
+      # 同地址以本轮的国家/城市后缀为准，往期条目保留，排序输出）
+      - name: Merge into px_all.txt
+        if: always()
+        run: |
+          python3 - << 'PY'
+          import os
+
+          def load(path):
+              entries = {}
+              if os.path.exists(path):
+                  with open(path, encoding="utf-8") as f:
+                      for line in f:
+                          line = line.strip()
+                          if line and not line.startswith("#"):
+                              entries[line.split("#")[0]] = line
+              return entries
+
+          all_px = load("px_all.txt")
+          new_px = load("px.txt")
+          before = len(all_px)
+          all_px.update(new_px)
+          with open("px_all.txt", "w", encoding="utf-8") as f:
+              for key in sorted(all_px):
+                  f.write(all_px[key] + "\n")
+          print(f"px_all: {before} -> {len(all_px)} (+{len(all_px) - before} new)")
+          PY
+
+      - name: Upload px artifact
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: px
-          path: px.txt
+          path: |
+            px.txt
+            px_all.txt
           if-no-files-found: warn
           retention-days: 7
 
-      - name: Commit px.txt back to repo
+      - name: Commit px files back to repo
         if: always()
         run: |
-          if [ ! -f px.txt ]; then
-            echo "px.txt 不存在，跳过回写"
+          if [ ! -f px.txt ] && [ ! -f px_all.txt ]; then
+            echo "px.txt / px_all.txt 均不存在，跳过回写"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add px.txt
+          git add px.txt px_all.txt
           if git diff --cached --quiet; then
-            echo "px.txt 无变化，跳过提交"
+            echo "px 文件无变化，跳过提交"
           else
-            git commit -m "chore: update px.txt ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git commit -m "chore: update px.txt + px_all.txt ($(date -u +%Y-%m-%dT%H:%MZ))"
             git push
           fi

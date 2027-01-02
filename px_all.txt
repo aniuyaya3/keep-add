@@ -2,8 +2,10 @@ http://103.127.84.180:3030#家宽_Bangladesh_Dhaka
 http://103.189.119.170:7272#家宽_Indonesia_Jember
 http://103.190.170.101:8090#家宽_Indonesia_Kutoarjo
 http://103.193.145.25:8089#家宽_Indonesia_Batam
+http://103.199.117.94:8080#家宽_Indonesia_Purwokerto
 http://103.220.23.91:9090#家宽_Indonesia_Pasuruan
 http://103.69.106.150:8185#家宽_Indonesia_Serang
+http://103.87.202.94:5566#家宽_Indonesia_Lamongan
 http://118.173.143.16:8080#家宽_Thailand_Phu_Khiao
 http://168.195.226.150:3131#家宽_Paraguay_Obligado
 http://181.129.244.4:999#家宽_Colombia_Cali
@@ -40,8 +42,13 @@ socks5://109.105.53.87:1080#家宽_Czechia_Breclav
 socks5://137.97.244.94:1080#家宽_India_Mumbai
 socks5://163.123.212.92:1080#家宽_United_States_Monticello
 socks5://175.139.216.25:1080#家宽_Malaysia_Johor_Bahru
+socks5://176.215.78.69:1080#家宽_Russia_Bryansk
+socks5://180.92.228.114:1080#家宽_Bangladesh_Dhaka
 socks5://185.93.62.178:1080#家宽_Czechia_Olomouc
 socks5://187.170.131.235:1080#家宽_Mexico_Cuauhtemoc
+socks5://190.5.69.110:1080#家宽_Honduras_Tegucigalpa
+socks5://195.60.131.187:1080#家宽_Italy_Lecce
+socks5://203.218.30.195:5001#家宽_Hong_Kong_Tsuen_Wan
 socks5://219.92.233.51:1080#家宽_Malaysia_Putrajaya
 socks5://36.37.220.241:1080#家宽_Cambodia_Siem_Reap
 socks5://46.229.250.10:6080#家宽_United_States_Sacramento

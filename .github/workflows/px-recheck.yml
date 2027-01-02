@@ -1,0 +1,57 @@
+name: px_all Weekly Recheck
+
+on:
+  schedule:
+    # 每周一次：UTC 周六 19:17 = 新加坡时间周日 03:17，
+    # 避开 cs 扫描班次（UTC 09:17 / 23:17）
+    - cron: "17 19 * * 6"
+  workflow_dispatch:
+
+# 回写 px_all.txt 需要写权限
+permissions:
+  contents: write
+
+# 与 cs 扫描共用并发组，两边都写 px_all.txt，绝不叠跑
+concurrency:
+  group: proxy-scan
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install "requests>=2.31"
+
+      - name: Recheck px_all.txt
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: python px_recheck.py --file px_all.txt --workers 64
+
+      - name: Commit px_all.txt back to repo
+        if: always()
+        run: |
+          if [ ! -f px_all.txt ]; then
+            echo "px_all.txt 不存在，跳过回写"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add px_all.txt
+          if git diff --cached --quiet; then
+            echo "px_all.txt 无变化，跳过提交"
+          else
+            git commit -m "chore: weekly px_all recheck ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git pull --rebase
+            git push
+          fi

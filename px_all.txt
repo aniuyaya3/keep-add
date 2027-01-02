@@ -1,0 +1,11 @@
+http://129.0.197.164:8080#家宽_Cameroon_Douala
+http://177.10.187.153:999#家宽_Honduras_Choloma
+http://190.237.238.56:999#家宽_Peru_Paijan
+http://190.237.238.84:999#家宽_Peru_Paijan
+http://190.97.251.202:999#家宽_Venezuela_Merida
+https://206.223.161.47:9443#家宽_Canada_Toronto
+socks5://125.62.213.106:1080#家宽_India_Rasapudipalem
+socks5://129.0.197.21:1080#家宽_Cameroon_Douala
+socks5://172.245.21.34:38755#家宽_United_States_Ashburn
+socks5://219.92.233.51:1080#家宽_Malaysia_Putrajaya
+socks5://77.52.252.183:1080#家宽_Ukraine_Kharkiv

@@ -1,4 +1,11 @@
-http://36.72.180.175:8080#家宽_Indonesia_Jakarta
-socks5://113.22.150.101:1080#家宽_Vietnam_Ho_Chi_Minh_City
-http://36.72.220.22:8080#家宽_Indonesia_Rajapolah
-socks5://103.125.69.195:1080#家宽_Pakistan_Karachi
+https://206.223.161.47:9443#家宽_Canada_Toronto
+socks5://172.245.21.34:38755#家宽_United_States_Ashburn
+http://190.97.251.202:999#家宽_Venezuela_Merida
+http://190.237.238.84:999#家宽_Peru_Paijan
+socks5://219.92.233.51:1080#家宽_Malaysia_Putrajaya
+socks5://77.52.252.183:1080#家宽_Ukraine_Kharkiv
+http://129.0.197.164:8080#家宽_Cameroon_Douala
+http://190.237.238.56:999#家宽_Peru_Paijan
+socks5://125.62.213.106:1080#家宽_India_Rasapudipalem
+socks5://129.0.197.21:1080#家宽_Cameroon_Douala
+http://177.10.187.153:999#家宽_Honduras_Choloma
